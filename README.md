@@ -12,7 +12,7 @@
   <img src="assets/app-icon/hicolor/256x256/apps/ai.storyteller.pdfcraft.png" width="128" height="128" alt="PdfCraft icon: an engraved lion on a red tile">
 </p>
 
-<h1 align="center">PdfCraft</h1>
+<h1 align="center">eloso PDF reader</h1>
 
 <p align="center">
   <b>The PDF workbench; an open-source, modern PDF reader and editor, built in pure Rust.</b><br>
